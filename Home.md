@@ -1,1 +1,1 @@
-Welcome to the not-a-bean wiki!
+Welcome to the web-lab wiki!
